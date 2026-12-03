@@ -33,6 +33,7 @@ Production and Beta are separate applications and can coexist on the same device
 
 For the best experience, use the latest stable Production release.
 
+DEM  offical website to get our other software etc :https://demlandingpage.netlify.app/
 ##  Security
 
 All official Production APKs are digitally signed. A SHA-256 checksum file is provided with each release to verify download integrity.
