@@ -16,6 +16,15 @@ No subscriptions. No account required.
 - Bookmark pages and resume reading where you stopped.
 - Customize your reading experience with themes and reader settings.
 - Receive announcements and application updates directly in the app.
+## Screenshots
+
+<p align="center">
+  <img src="ChatGPT Image Dec 3, 2026, 10_50_32 PM.webp" width="180" alt="Home Screen" />
+  <img src="ChatGPT Image Dec 3, 2026, 10_50_44 PM.webp" width="180" alt="Manga Reader" />
+  <img src="ChatGPT Image Dec 3, 2026, 10_50_52 PM.webp" width="180" alt="Novel Reader" />
+  <img src="ChatGPT Image Dec 3, 2026, 10_51_07 PM.webp" width="180" alt="Library" />
+</p>
+
 
 ##  Download
 
